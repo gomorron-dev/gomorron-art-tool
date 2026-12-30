@@ -1,0 +1,8 @@
+<resources>
+    <color name="mat">#0F2B2A</color>
+    <style name="Theme.ArtTool" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/mat</item>
+        <item name="android:colorAccent">#F5C84B</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A sunrise drawn by a pencil line: gomorron means good morning. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:strokeColor="#F5C84B" android:strokeWidth="4" android:strokeLineCap="round"
+        android:pathData="M39,64 A15,15 0 0 1 69,64" />
+    <path android:strokeColor="#F5C84B" android:strokeWidth="4" android:strokeLineCap="round"
+        android:pathData="M54,41 V35 M37.7,47.7 L33.5,43.5 M70.3,47.7 L74.5,43.5" />
+    <path android:strokeColor="#F4F7F2" android:strokeWidth="4" android:strokeLineCap="round"
+        android:pathData="M29,64 H79 M41,73 H67" />
+</vector>

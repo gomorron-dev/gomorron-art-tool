@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Artwork never goes to cloud backup. A direct phone-to-phone transfer may carry it. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="root" path="." />
+        <exclude domain="file" path="." />
+        <exclude domain="sharedpref" path="." />
+    </cloud-backup>
+    <device-transfer>
+        <include domain="file" path="sessions" />
+        <include domain="sharedpref" path="." />
+    </device-transfer>
+</data-extraction-rules>
